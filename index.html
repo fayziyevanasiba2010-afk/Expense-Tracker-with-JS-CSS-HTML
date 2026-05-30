@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Expense Tracker</h1>
+
+        <h2>Balance: $<span id="balance">0</span></h2>
+
+        <form id="transaction-form">
+
+            <input
+                type="text"
+                id="description"
+                placeholder="Description"
+                required
+            >
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="Amount"
+                required
+            >
+
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+            <select id="category">
+                <option>Food</option>
+                <option>Rent</option>
+                <option>Entertainment</option>
+                <option>Transportation</option>
+                <option>Other</option>
+            </select>
+
+            <button type="submit">Add Transaction</button>
+
+        </form>
+
+        <h3>Transactions</h3>
+        <ul id="transaction-list"></ul>
+
+        <h3>Category Breakdown</h3>
+        <ul id="category-summary"></ul>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

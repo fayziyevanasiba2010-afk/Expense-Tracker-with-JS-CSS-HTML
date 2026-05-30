@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Arial", sans-serif;
+    background: #fbd0fe;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    background: #f589fd;
+    padding: 30px;
+    width: 500px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #9115ad;
+    border-radius: 15px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #9115ad;
+    border-radius: 15px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    background: #d35ae8;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+
+li {
+    margin: 8px 0;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+
+h1 {
+    text-align: center;
+    background: #e8ddff;
+    padding: 15px;
+    border-radius: 50px;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    background: #f3ecff;
+    padding: 12px;
+    border-radius: 20px;
+    font-weight: 800;
+}
+
+#transaction-list li {
+    list-style: none;
+    background: #faf7ff;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 15px;
+}
+
+/* * {
+    font-weight: 600;
+} */
+
+h1, h2, h3 {
+    font-weight: 800;
+}
